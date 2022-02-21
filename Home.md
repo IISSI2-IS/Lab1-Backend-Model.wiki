@@ -120,9 +120,9 @@ Keep in mind the requirements described at: https://github.eii.us.es/IISSI2-IS/D
 And this is the Entity diagram proposed:
 
 ***
-![Uploading DeliverUS-EntityDiagram.drawio.png…]()
 
-[[https://github.eii.us.es/IISSI2-IS/DeliverUS-ProjectRequirements/wiki/DeliverUS-EntityDiagram.drawio.png|height=700px]]
+
+[[https://raw.githubusercontent.com/wiki/IISSI2-IS/Lab1-Backend-Model/DeliverUS-EntityDiagram.drawio.png|height=700px]]
 
 ***
 
